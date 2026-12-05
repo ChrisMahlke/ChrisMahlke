@@ -17,7 +17,13 @@ Application Developer working on how people use AI systems and on the interfaces
 
 A collection of independently designed and developed native applications for Apple platforms.
 
-[Opisometer](https://chrismahlke.github.io/opisometer/) · [Meridian](https://chrismahlke.github.io/meridian/) · [LOC IQ](https://chrismahlke.github.io/lociq/) · [Mot Juste](https://chrismahlke.github.io/motjuste/) · [Sparrow](https://chrismahlke.github.io/mahjong/)
+<p>
+<a href="https://chrismahlke.github.io/opisometer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/opisometer-dark.png"><img src="images/opisometer-light.png" width="96" height="92" alt="Opisometer"></picture></a>
+<a href="https://chrismahlke.github.io/meridian/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/meridian-dark.png"><img src="images/meridian-light.png" width="96" height="92" alt="Meridian"></picture></a>
+<a href="https://chrismahlke.github.io/lociq/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lociq-dark.png"><img src="images/lociq-light.png" width="96" height="92" alt="LOC IQ"></picture></a>
+<a href="https://chrismahlke.github.io/motjuste/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/motjuste-dark.png"><img src="images/motjuste-light.png" width="96" height="92" alt="Mot Juste"></picture></a>
+<a href="https://chrismahlke.github.io/mahjong/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sparrow-dark.png"><img src="images/sparrow-light.png" width="96" height="92" alt="Sparrow"></picture></a>
+</p>
 
 Screens and details for each one are on my portfolio, [chrismahlke.github.io](https://chrismahlke.github.io/).
 
