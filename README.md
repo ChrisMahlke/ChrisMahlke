@@ -36,4 +36,12 @@ Native apps for iPhone, iPad, Mac and Apple Watch, built end to end. No account,
     <td width="72"><a href="https://github.com/ChrisMahlke/mahjong"><img src="images/sparrow.png" width="56" height="56" alt="Sparrow"></a></td>
     <td><a href="https://github.com/ChrisMahlke/mahjong"><b>Sparrow</b></a><br>Mahjong four ways, with a coach that explains each move.<br><sub>iPhone, iPad and Mac</sub></td>
   </tr>
+  <tr>
+    <td width="72"><img src="images/faraday.png" width="56" height="56" alt="Faraday"></td>
+    <td><b>Faraday</b><br>Private AI chat that runs on the iPhone.<br><sub>iPhone, iPad and Apple Watch</sub></td>
+  </tr>
+  <tr>
+    <td width="72"><img src="images/move.png" width="56" height="56" alt="Move"></td>
+    <td><b>Move</b><br>Your day's movement on one dial.<br><sub>iPhone and Apple Watch</sub></td>
+  </tr>
 </table>
