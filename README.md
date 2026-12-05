@@ -14,6 +14,7 @@ Application Developer working on how people use AI systems and on the interfaces
 ## Apps
 
 Native apps for iPhone, iPad, Mac and Apple Watch, built end to end. No account, no ads, no tracking.
+Screens and details for each one are on my portfolio, [chrismahlke.github.io](https://chrismahlke.github.io/).
 
 <table>
   <tr>
