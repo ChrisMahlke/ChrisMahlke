@@ -13,7 +13,7 @@ Application Developer working on how people use AI systems and on the interfaces
 
 ## Projects
 
-### Independent Apple Application Development
+### Independent iOS Application Development
 
 A collection of independently designed and developed native applications for Apple platforms.
 
