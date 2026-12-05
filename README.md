@@ -3,7 +3,7 @@ Application Developer working on how people use AI systems and on the interfaces
 ## Current work
 
 - **Agentic systems:** tool calling on the Claude, Gemini and OpenAI Responses APIs; Model Context Protocol (MCP) workflows with dynamic tool discovery.
-- **Geospatial AI:** models grounded in Google Maps and external location data.
+- **Geospatial:** map applications on Google Maps Platform, ArcGIS, Mapbox and Apple MapKit; models grounded in Google Maps and external location data.
 - **Fine-tuning:** QLoRA adapters for open-weight models with Hugging Face Transformers, TRL and PEFT.
 - **On-device inference:** quantized GGUF models through llama.cpp on iPhone, and Apple's Foundation Models framework.
 
