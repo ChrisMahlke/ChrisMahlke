@@ -2,8 +2,10 @@ Application Developer working on how people use AI systems and on the interfaces
 
 ## Current work
 
-- Building geospatial AI applications on the Claude API, the Gemini API and the OpenAI Responses API, with tool calling and external data.
-- Developing agent workflows with the Model Context Protocol (MCP), dynamic tool discovery and Google Maps grounding, so models can reach services and location data.
+- **Agentic systems:** tool calling on the Claude, Gemini and OpenAI Responses APIs; Model Context Protocol (MCP) workflows with dynamic tool discovery.
+- **Geospatial AI:** models grounded in Google Maps and external location data.
+- **Fine-tuning:** QLoRA adapters for open-weight models with Hugging Face Transformers, TRL and PEFT.
+- **On-device inference:** quantized GGUF models through llama.cpp on iPhone, and Apple's Foundation Models framework.
 
 ## Recognition
 
@@ -13,7 +15,7 @@ First place, 2025.
 <a href="https://c3.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/c3ai-dark.png"><img src="images/c3ai-light.png" width="20" height="20" align="absmiddle" alt="C3 AI"></picture></a>&nbsp; **LLM fine-tuning competition at C3 AI**<br>
 First place across the company, judged on how much the model's grasp of the C3 AI Platform improved.
 
-<a href="https://mapsplatform.google.com/"><img src="images/google-maps.png" width="20" height="20" align="absmiddle" alt="Google Maps Platform"></a>&nbsp; **Google Maps Platform Hackathon**<br>
+<a href="https://mapsplatform.google.com/"><img src="images/google-maps.png" width="20" height="20" align="absmiddle" alt="Google Maps Platform"></a>&nbsp; **Google Maps Platform Awards**<br>
 First place, [Art of the Map](https://mapsplatform.google.com/resources/blog/announcing-the-winners-of-the-first-annual-google-maps-platform-awards/#:~:text=Best%20of%20Art%20of%20the%20Map).
 
 ## Projects
