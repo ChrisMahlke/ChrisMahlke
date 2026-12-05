@@ -14,7 +14,7 @@ First place, 2025.
 First place across the company, judged on how much the model's grasp of the C3 AI Platform improved.
 
 <a href="https://mapsplatform.google.com/"><img src="images/google-maps.png" width="20" height="20" align="absmiddle" alt="Google Maps Platform"></a>&nbsp; **Google Maps Platform Hackathon**<br>
-First place, Art of the Map.
+First place, [Art of the Map](https://mapsplatform.google.com/resources/blog/announcing-the-winners-of-the-first-annual-google-maps-platform-awards/#:~:text=Best%20of%20Art%20of%20the%20Map).
 
 ## Projects
 
