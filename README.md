@@ -25,11 +25,11 @@ Native apps for iPhone, iPad, Mac and Apple Watch, built end to end. No account,
     <td width="50%" valign="top"><a href="https://chrismahlke.github.io/motjuste/"><img src="images/motjuste.png" width="80" height="80" align="left" alt="Mot Juste"></a><a href="https://chrismahlke.github.io/motjuste/"><b>Mot Juste</b></a><br>Find the exactly right word, and make it yours.<br clear="left"><sub>iPhone and iPad</sub></td>
   </tr>
   <tr>
+    <td width="50%" valign="top"><a href="https://chrismahlke.github.io/broke/"><img src="images/broke.png" width="80" height="80" align="left" alt="Broke"></a><a href="https://chrismahlke.github.io/broke/"><b>Broke</b></a><br>A private budget that never connects to a bank.<br clear="left"><sub>iPhone, iPad and Mac</sub></td>
     <td width="50%" valign="top"><a href="https://github.com/ChrisMahlke/mahjong"><img src="images/sparrow.png" width="80" height="80" align="left" alt="Sparrow"></a><a href="https://github.com/ChrisMahlke/mahjong"><b>Sparrow</b></a><br>Mahjong four ways, with a coach that explains each move.<br clear="left"><sub>iPhone, iPad and Mac</sub></td>
-    <td width="50%" valign="top"><img src="images/faraday.png" width="80" height="80" align="left" alt="Faraday"><b>Faraday</b><br>Private AI chat that runs on the iPhone.<br clear="left"><sub>iPhone, iPad and Apple Watch</sub></td>
   </tr>
   <tr>
+    <td width="50%" valign="top"><img src="images/faraday.png" width="80" height="80" align="left" alt="Faraday"><b>Faraday</b><br>Private AI chat that runs on the iPhone.<br clear="left"><sub>iPhone, iPad and Apple Watch</sub></td>
     <td width="50%" valign="top"><img src="images/move.png" width="80" height="80" align="left" alt="Move"><b>Move</b><br>Your day's movement on one dial.<br clear="left"><sub>iPhone and Apple Watch</sub></td>
-    <td width="50%"></td>
   </tr>
 </table>
