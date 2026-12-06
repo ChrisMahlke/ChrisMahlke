@@ -56,3 +56,8 @@ Spatial analytics, demographic analysis, cloud architecture and data-driven appl
 <a href="https://github.com/ChrisMahlke/doppelganger-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-engine-dark.png"><img src="images/doppelganger-engine-light.png" width="100" height="108" alt="Doppelgänger Engine"></picture></a>
 <a href="https://github.com/ChrisMahlke/api-gateway-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/api-gateway-spec-dark.png"><img src="images/api-gateway-spec-light.png" width="100" height="108" alt="API Gateway spec"></picture></a>
 </p>
+
+## Writing
+
+- [Building A Location Application Without A Map](https://medium.com/@cmahlke/building-a-location-application-without-a-map-215ef8c56601), Medium, May 2026
+- [Engineering Local-First AI: A Blueprint for Native iOS LLM Runtimes](https://medium.com/@cmahlke/engineering-local-first-ai-a-blueprint-for-native-ios-llm-runtimes-8c568dc71317), Medium, May 2026
