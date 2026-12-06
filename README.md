@@ -9,13 +9,13 @@ Application Developer working on how people use AI systems and on the interfaces
 
 ## Recognition
 
-<a href="https://c3.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/c3ai-dark.png"><img src="images/c3ai-light.png" width="20" height="20" align="absmiddle" alt="C3 AI"></picture></a>&nbsp; **C3 Agentic Hackathon**<br>
-First place, 2025.
+<a href="https://c3.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/c3ai-dark.png"><img src="images/c3ai-light.png" width="20" height="20" align="absmiddle" alt="C3 AI"></picture></a>&nbsp; **C3 Agentic Hackathon, 2025**<br>
+First place, UI/UX.
 
-<a href="https://c3.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/c3ai-dark.png"><img src="images/c3ai-light.png" width="20" height="20" align="absmiddle" alt="C3 AI"></picture></a>&nbsp; **LLM fine-tuning competition at C3 AI**<br>
+<a href="https://c3.ai/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/c3ai-dark.png"><img src="images/c3ai-light.png" width="20" height="20" align="absmiddle" alt="C3 AI"></picture></a>&nbsp; **LLM fine-tuning competition at C3 AI, 2025**<br>
 First place across the company, judged on how much the model's grasp of the C3 AI Platform improved.
 
-<a href="https://mapsplatform.google.com/"><img src="images/google-maps.png" width="20" height="20" align="absmiddle" alt="Google Maps Platform"></a>&nbsp; **Google Maps Platform Awards**<br>
+<a href="https://mapsplatform.google.com/"><img src="images/google-maps.png" width="20" height="20" align="absmiddle" alt="Google Maps Platform"></a>&nbsp; **Google Maps Platform Awards, 20 Year Anniversary, 2025**<br>
 First place, [Art of the Map](https://mapsplatform.google.com/resources/blog/announcing-the-winners-of-the-first-annual-google-maps-platform-awards/#:~:text=Best%20of%20Art%20of%20the%20Map).
 
 ## Projects
