@@ -20,7 +20,7 @@ First place, [Art of the Map](https://mapsplatform.google.com/resources/blog/ann
 
 ## Projects
 
-### Independent iOS Application Development
+### iOS Application Development
 
 A collection of independently designed and developed native applications for Apple platforms.
 
