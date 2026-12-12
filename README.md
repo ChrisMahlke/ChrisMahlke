@@ -37,6 +37,8 @@ A collection of independently designed and developed native applications for App
 
 Screens and details for each one are on my portfolio, [chrismahlke.github.io](https://chrismahlke.github.io/).
 
+<br>
+
 ### Artificial Intelligence & Agentic Systems
 
 Application engineering, large language model integration, model fine-tuning, on-device inference and intelligent workflows.
@@ -46,6 +48,8 @@ Application engineering, large language model integration, model fine-tuning, on
 <a href="https://github.com/ChrisMahlke/terraguard"><picture><source media="(prefers-color-scheme: dark)" srcset="images/terraguard-dark.png"><img src="images/terraguard-light.png" width="100" height="92" alt="Terraguard"></picture></a>
 <a href="https://github.com/ChrisMahlke/NeuroPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="images/neuropulse-dark.png"><img src="images/neuropulse-light.png" width="100" height="92" alt="NeuroPulse"></picture></a>
 </p>
+
+<br>
 
 ### Geospatial Intelligence & Software Architecture
 
@@ -59,6 +63,8 @@ Spatial analytics, demographic analysis, cloud architecture and data-driven appl
 </p>
 
 [Chorographer](https://chrismahlke.github.io/chorographer/) writes a short description of any place outlined on a map, from facts measured in open geospatial data, and checks every sentence against those facts before showing it.
+
+<br>
 
 ## Writing
 
