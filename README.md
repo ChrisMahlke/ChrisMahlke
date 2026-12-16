@@ -63,7 +63,7 @@ Spatial analytics, demographic analysis, cloud architecture and data-driven appl
 <a href="https://github.com/ChrisMahlke/api-gateway-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/api-gateway-spec-dark.png"><img src="images/api-gateway-spec-light.png" width="100" height="108" alt="API Gateway spec"></picture></a>
 </p>
 
-[Chorographer](https://chrismahlke.github.io/chorographer/) writes a short description of any place outlined on a map, from facts measured in open geospatial data, and checks every sentence against those facts before showing it. The [Chorographer API](https://chrismahlke.github.io/chorographer/api/) offers the same descriptions to iOS and Android apps, web apps, scripts and the command line.
+[Chorographer](https://chrismahlke.github.io/chorographer/) describes any place outlined on a map. A language model, or a set of templates, writes the description from facts measured in open geospatial data, and code checks every sentence against those facts before it is shown, so no number or name comes from the model. The [web app](https://chrismahlke.github.io/chorographer/web/) shows the checked text beside the map, with the evidence behind each sentence. The [Chorographer API](https://chrismahlke.github.io/chorographer/api/) offers the same descriptions to iOS and Android apps, web apps, scripts and the command line.
 
 <br>
 
