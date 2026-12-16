@@ -57,6 +57,7 @@ Spatial analytics, demographic analysis, cloud architecture and data-driven appl
 
 <p>
   <a href="https://chrismahlke.github.io/chorographer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-dark.png"><img src="images/chorographer-light.png" width="100" height="108" alt="Chorographer"></picture></a>
+<a href="https://chrismahlke.github.io/chorographer/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-web-dark.png"><img src="images/chorographer-web-light.png" width="100" height="108" alt="Chorographer web app"></picture></a>
 <a href="https://chrismahlke.github.io/chorographer/api/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-api-dark.png"><img src="images/chorographer-api-light.png" width="100" height="108" alt="Chorographer API"></picture></a>
 <a href="https://github.com/ChrisMahlke/doppelganger"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-dark.png"><img src="images/doppelganger-light.png" width="100" height="108" alt="Demographic Doppelgänger"></picture></a>
 <a href="https://github.com/ChrisMahlke/doppelganger-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-engine-dark.png"><img src="images/doppelganger-engine-light.png" width="100" height="108" alt="Doppelgänger Engine"></picture></a>
