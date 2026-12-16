@@ -24,16 +24,56 @@ First place, [Art of the Map](https://mapsplatform.google.com/resources/blog/ann
 
 A collection of independently designed and developed native applications for Apple platforms.
 
-<p>
-<a href="https://chrismahlke.github.io/opisometer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/opisometer-dark.png"><img src="images/opisometer-light.png" width="100" height="92" alt="Opisometer"></picture></a>
-<a href="https://chrismahlke.github.io/meridian/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/meridian-dark.png"><img src="images/meridian-light.png" width="100" height="92" alt="Meridian"></picture></a>
-<a href="https://chrismahlke.github.io/lociq/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lociq-dark.png"><img src="images/lociq-light.png" width="100" height="92" alt="LOC IQ"></picture></a>
-<a href="https://chrismahlke.github.io/motjuste/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/motjuste-dark.png"><img src="images/motjuste-light.png" width="100" height="92" alt="Mot Juste"></picture></a>
-<a href="https://chrismahlke.github.io/broke/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/broke-dark.png"><img src="images/broke-light.png" width="100" height="92" alt="Broke"></picture></a>
-<a href="https://chrismahlke.github.io/mahjong/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sparrow-dark.png"><img src="images/sparrow-light.png" width="100" height="92" alt="Sparrow"></picture></a>
-<a href="https://chrismahlke.github.io/faraday/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/faraday-dark.png"><img src="images/faraday-light.png" width="100" height="92" alt="Faraday"></picture></a>
-<a href="https://chrismahlke.github.io/move/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/move-dark.png"><img src="images/move-light.png" width="100" height="92" alt="Move"></picture></a>
-</p>
+<table>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/opisometer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/opisometer-dark.png"><img src="images/opisometer-light.png" width="64" height="64" alt="Opisometer"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/opisometer/"><b>Opisometer</b></a><br>
+Measures distance and area on Apple Maps, with an elevation profile for every route and a 3D terrain model you can place on a table in AR. For iPhone and iPad.<br>
+<code>SwiftUI</code> <code>MapKit</code> <code>Swift Charts</code> <code>RealityKit</code> <code>ARKit</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/meridian/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/meridian-dark.png"><img src="images/meridian-light.png" width="64" height="64" alt="Meridian"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/meridian/"><b>Meridian</b></a><br>
+Puts the sun, the moon, your heading and the time on one dial, with every position computed on the device. For iPhone, iPad and Apple Watch, with a 3D sky dome, widgets and a golden-hour Live Activity.<br>
+<code>SwiftUI</code> <code>Metal</code> <code>WidgetKit</code> <code>ActivityKit</code> <code>watchOS</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/lociq/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/lociq-dark.png"><img src="images/lociq-light.png" width="64" height="64" alt="LOC IQ"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/lociq/"><b>LOC IQ</b></a><br>
+U.S. Census figures for the city you're standing in: population, income, housing, education and commuting on one screen, with neighboring cities a swipe away. For iPhone, iPad and Apple Watch, in 12 languages.<br>
+<code>SwiftUI</code> <code>Core Location</code> <code>Census ACS API</code> <code>TIGERweb</code> <code>watchOS</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/motjuste/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/motjuste-dark.png"><img src="images/motjuste-light.png" width="64" height="64" alt="Mot Juste"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/motjuste/"><b>Mot Juste</b></a><br>
+Describe a word and get it back from Apple's on-device Foundation Models, backed by a 125,000-word offline dictionary. Sharpen marks clichés, padding and vague language in your own sentences.<br>
+<code>SwiftUI</code> <code>Foundation Models</code> <code>Natural Language</code> <code>SQLite</code> <code>CloudKit</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/broke/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/broke-dark.png"><img src="images/broke-light.png" width="64" height="64" alt="Broke"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/broke/"><b>Broke</b></a><br>
+A private budget for iPhone, iPad and Mac that never connects to a bank: type an amount, say it, or photograph a receipt. Foundation Models draft each entry, and code checks every amount, date and category.<br>
+<code>SwiftUI</code> <code>SwiftData</code> <code>Foundation Models</code> <code>Speech</code> <code>Vision</code> <code>CloudKit</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/mahjong/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sparrow-dark.png"><img src="images/sparrow-light.png" width="64" height="64" alt="Sparrow"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/mahjong/"><b>Sparrow</b></a><br>
+Mahjong under four rule sets, Hong Kong, Riichi, Chinese Official and American, against computer opponents, with a coach, or with friends nearby. For iPhone, iPad and Mac.<br>
+<code>SwiftUI</code> <code>Swift packages</code> <code>Game Center</code> <code>Multipeer Connectivity</code> <code>Hummingbird</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/faraday/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/faraday-dark.png"><img src="images/faraday-light.png" width="64" height="64" alt="Faraday"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/faraday/"><b>Faraday</b></a><br>
+Private AI chat that runs open-weight models such as Qwen, Llama, DeepSeek and Gemma on iPhone and iPad, with no server. An Apple Watch app streams the replies.<br>
+<code>SwiftUI</code> <code>llama.cpp</code> <code>GGUF</code> <code>Swift concurrency</code> <code>WatchConnectivity</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/move/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/move-dark.png"><img src="images/move-light.png" width="64" height="64" alt="Move"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/move/"><b>Move</b></a><br>
+Your day's movement on a 24-hour dial lit by the sun, with a bar for every two minutes of steps. For iPhone and Apple Watch.<br>
+<code>SwiftUI</code> <code>Metal shaders</code> <code>HealthKit</code> <code>Core Motion</code> <code>watchOS</code></td>
+</tr>
+</table>
 
 Screens and details for each one are on my portfolio, [chrismahlke.github.io](https://chrismahlke.github.io/).
 
@@ -43,11 +83,26 @@ Screens and details for each one are on my portfolio, [chrismahlke.github.io](ht
 
 Application engineering, large language model integration, model fine-tuning, on-device inference and intelligent workflows.
 
-<p>
-<a href="https://github.com/ChrisMahlke/falken"><picture><source media="(prefers-color-scheme: dark)" srcset="images/falken-dark.png"><img src="images/falken-light.png" width="100" height="92" alt="Falken"></picture></a>
-<a href="https://github.com/ChrisMahlke/terraguard"><picture><source media="(prefers-color-scheme: dark)" srcset="images/terraguard-dark.png"><img src="images/terraguard-light.png" width="100" height="92" alt="Terraguard"></picture></a>
-<a href="https://github.com/ChrisMahlke/NeuroPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="images/neuropulse-dark.png"><img src="images/neuropulse-light.png" width="100" height="92" alt="NeuroPulse"></picture></a>
-</p>
+<table>
+<tr>
+<td valign="top"><a href="https://github.com/ChrisMahlke/falken"><picture><source media="(prefers-color-scheme: dark)" srcset="images/falken-dark.png"><img src="images/falken-light.png" width="64" height="64" alt="Falken"></picture></a></td>
+<td valign="top"><a href="https://github.com/ChrisMahlke/falken"><b>Falken</b></a><br>
+An offline chat app for iPhone and iPad that runs a quantized Gemma model on the device, through a Swift wrapper around llama.cpp.<br>
+<code>Swift</code> <code>SwiftUI</code> <code>llama.cpp</code> <code>GGUF</code> <code>Gemma</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/ChrisMahlke/terraguard"><picture><source media="(prefers-color-scheme: dark)" srcset="images/terraguard-dark.png"><img src="images/terraguard-light.png" width="64" height="64" alt="Terraguard"></picture></a></td>
+<td valign="top"><a href="https://github.com/ChrisMahlke/terraguard"><b>Terraguard</b></a><br>
+Offline disaster-response triage that turns messy incident reports into strict JSON, ICS-213 and ICS-214 forms and radio phrasing. Built for the OpenAI Hackathon.<br>
+<code>Python</code> <code>gpt-oss</code> <code>QLoRA</code> <code>Hugging Face</code> <code>Next.js</code> <code>MapLibre</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/ChrisMahlke/NeuroPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="images/neuropulse-dark.png"><img src="images/neuropulse-light.png" width="64" height="64" alt="NeuroPulse"></picture></a></td>
+<td valign="top"><a href="https://github.com/ChrisMahlke/NeuroPulse"><b>NeuroPulse</b></a><br>
+Real-time stroke triage and hospital routing from streaming EMS data, with Vertex AI predictions on joined Kafka streams and a live dashboard.<br>
+<code>Confluent Kafka</code> <code>Vertex AI</code> <code>Gemini</code> <code>FastAPI</code> <code>WebSockets</code> <code>Next.js</code></td>
+</tr>
+</table>
 
 <br>
 
@@ -55,16 +110,44 @@ Application engineering, large language model integration, model fine-tuning, on
 
 Spatial analytics, demographic analysis, cloud architecture and data-driven application development.
 
-<p>
-  <a href="https://chrismahlke.github.io/chorographer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-dark.png"><img src="images/chorographer-light.png" width="100" height="108" alt="Chorographer"></picture></a>
-<a href="https://chrismahlke.github.io/chorographer/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-web-dark.png"><img src="images/chorographer-web-light.png" width="100" height="108" alt="Chorographer web app"></picture></a>
-<a href="https://chrismahlke.github.io/chorographer/api/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-api-dark.png"><img src="images/chorographer-api-light.png" width="100" height="108" alt="Chorographer API"></picture></a>
-<a href="https://github.com/ChrisMahlke/doppelganger"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-dark.png"><img src="images/doppelganger-light.png" width="100" height="108" alt="Demographic Doppelgänger"></picture></a>
-<a href="https://github.com/ChrisMahlke/doppelganger-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-engine-dark.png"><img src="images/doppelganger-engine-light.png" width="100" height="108" alt="Doppelgänger Engine"></picture></a>
-<a href="https://github.com/ChrisMahlke/api-gateway-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/api-gateway-spec-dark.png"><img src="images/api-gateway-spec-light.png" width="100" height="108" alt="API Gateway spec"></picture></a>
-</p>
-
-[Chorographer](https://chrismahlke.github.io/chorographer/) describes any place outlined on a map. A language model, or a set of templates, writes the description from facts measured in open geospatial data, and code checks every sentence against those facts before it is shown, so no number or name comes from the model. The [web app](https://chrismahlke.github.io/chorographer/web/) shows the checked text beside the map, with the evidence behind each sentence. The [Chorographer API](https://chrismahlke.github.io/chorographer/api/) offers the same descriptions to iOS and Android apps, web apps, scripts and the command line.
+<table>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/chorographer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-dark.png"><img src="images/chorographer-light.png" width="64" height="64" alt="Chorographer"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/chorographer/"><b>Chorographer</b></a><br>
+Describes any place outlined on a map from facts measured in open geospatial data. A language model or templates write the text, and code checks every sentence against those facts before it is shown.<br>
+<code>Python</code> <code>FastAPI</code> <code>DuckDB</code> <code>Rasterio</code> <code>Shapely</code> <code>STAC</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/chorographer/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-web-dark.png"><img src="images/chorographer-web-light.png" width="64" height="64" alt="Chorographer web app"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/chorographer/web/"><b>Chorographer web app</b></a><br>
+Shows Chorographer's checked description beside the map, with the evidence behind each sentence.<br>
+<code>React</code> <code>TypeScript</code> <code>MapLibre GL</code> <code>Tailwind CSS</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://chrismahlke.github.io/chorographer/api/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-api-dark.png"><img src="images/chorographer-api-light.png" width="64" height="64" alt="Chorographer API"></picture></a></td>
+<td valign="top"><a href="https://chrismahlke.github.io/chorographer/api/"><b>Chorographer API</b></a><br>
+Offers the same descriptions over HTTP to iOS and Android apps, web apps, scripts and the command line.<br>
+<code>Python</code> <code>FastAPI</code> <code>Pydantic</code> <code>OpenAPI</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/ChrisMahlke/doppelganger"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-dark.png"><img src="images/doppelganger-light.png" width="64" height="64" alt="Demographic Doppelgänger"></picture></a></td>
+<td valign="top"><a href="https://github.com/ChrisMahlke/doppelganger"><b>Demographic Doppelgänger</b></a><br>
+Finds any U.S. ZIP code's demographic twin elsewhere in the country and draws both on a map. Built for the Google Cloud Run Hackathon.<br>
+<code>React</code> <code>TypeScript</code> <code>Google Maps Platform</code> <code>Gemini</code> <code>Cloud Run</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/ChrisMahlke/doppelganger-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-engine-dark.png"><img src="images/doppelganger-engine-light.png" width="64" height="64" alt="Doppelgänger Engine"></picture></a></td>
+<td valign="top"><a href="https://github.com/ChrisMahlke/doppelganger-engine"><b>Doppelgänger Engine</b></a><br>
+The private service behind Demographic Doppelgänger: it fetches Census data, asks Gemini for a profile and matching ZIP codes, and caches the results in Firestore.<br>
+<code>Python</code> <code>Flask</code> <code>Gemini</code> <code>Firestore</code> <code>Cloud Run</code> <code>Docker</code></td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/ChrisMahlke/api-gateway-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/api-gateway-spec-dark.png"><img src="images/api-gateway-spec-light.png" width="64" height="64" alt="API Gateway spec"></picture></a></td>
+<td valign="top"><a href="https://github.com/ChrisMahlke/api-gateway-spec"><b>API Gateway spec</b></a><br>
+The OpenAPI 2.0 spec for the Google Cloud API Gateway in front of the engine: it checks API keys and routes requests to Cloud Run with IAM authentication.<br>
+<code>OpenAPI 2.0</code> <code>Google Cloud API Gateway</code> <code>IAM</code> <code>Cloud Run</code></td>
+</tr>
+</table>
 
 <br>
 
