@@ -57,12 +57,13 @@ Spatial analytics, demographic analysis, cloud architecture and data-driven appl
 
 <p>
   <a href="https://chrismahlke.github.io/chorographer/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-dark.png"><img src="images/chorographer-light.png" width="100" height="108" alt="Chorographer"></picture></a>
+<a href="https://chrismahlke.github.io/chorographer/api/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/chorographer-api-dark.png"><img src="images/chorographer-api-light.png" width="100" height="108" alt="Chorographer API"></picture></a>
 <a href="https://github.com/ChrisMahlke/doppelganger"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-dark.png"><img src="images/doppelganger-light.png" width="100" height="108" alt="Demographic Doppelgänger"></picture></a>
 <a href="https://github.com/ChrisMahlke/doppelganger-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-engine-dark.png"><img src="images/doppelganger-engine-light.png" width="100" height="108" alt="Doppelgänger Engine"></picture></a>
 <a href="https://github.com/ChrisMahlke/api-gateway-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/api-gateway-spec-dark.png"><img src="images/api-gateway-spec-light.png" width="100" height="108" alt="API Gateway spec"></picture></a>
 </p>
 
-[Chorographer](https://chrismahlke.github.io/chorographer/) writes a short description of any place outlined on a map, from facts measured in open geospatial data, and checks every sentence against those facts before showing it.
+[Chorographer](https://chrismahlke.github.io/chorographer/) writes a short description of any place outlined on a map, from facts measured in open geospatial data, and checks every sentence against those facts before showing it. The [Chorographer API](https://chrismahlke.github.io/chorographer/api/) offers the same descriptions to iOS and Android apps, web apps, scripts and the command line.
 
 <br>
 
