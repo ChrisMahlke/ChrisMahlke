@@ -28,8 +28,6 @@ First place, [Art of the Map](https://mapsplatform.google.com/resources/blog/ann
 <a href="https://chrismahlke.github.io/broke/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/broke-dark.png"><img src="images/broke-light.png" width="48" height="48" alt="Broke" title="Broke"></picture></a>
 <a href="https://chrismahlke.github.io/mahjong/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/sparrow-dark.png"><img src="images/sparrow-light.png" width="48" height="48" alt="Sparrow" title="Sparrow"></picture></a>
 
-<br>
-
 ### [iOS Application Development](https://github.com/ChrisMahlke/ChrisMahlke/blob/master/projects/ios.md)
 
 A collection of independently designed and developed native applications for Apple platforms.
@@ -40,8 +38,6 @@ A collection of independently designed and developed native applications for App
 <a href="https://chrismahlke.github.io/motjuste/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/motjuste-dark.png"><img src="images/motjuste-light.png" width="48" height="48" alt="Mot Juste" title="Mot Juste"></picture></a>
 <a href="https://chrismahlke.github.io/move/"><picture><source media="(prefers-color-scheme: dark)" srcset="images/move-dark.png"><img src="images/move-light.png" width="48" height="48" alt="Move" title="Move"></picture></a>
 
-<br>
-
 ### [Artificial Intelligence & Agentic Systems](https://github.com/ChrisMahlke/ChrisMahlke/blob/master/projects/ai.md)
 
 Application engineering, large language model integration, model fine-tuning, on-device inference and intelligent workflows.
@@ -49,8 +45,6 @@ Application engineering, large language model integration, model fine-tuning, on
 <a href="https://github.com/ChrisMahlke/falken"><picture><source media="(prefers-color-scheme: dark)" srcset="images/falken-dark.png"><img src="images/falken-light.png" width="48" height="48" alt="Falken" title="Falken"></picture></a>
 <a href="https://github.com/ChrisMahlke/terraguard"><picture><source media="(prefers-color-scheme: dark)" srcset="images/terraguard-dark.png"><img src="images/terraguard-light.png" width="48" height="48" alt="Terraguard" title="Terraguard"></picture></a>
 <a href="https://github.com/ChrisMahlke/NeuroPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="images/neuropulse-dark.png"><img src="images/neuropulse-light.png" width="48" height="48" alt="NeuroPulse" title="NeuroPulse"></picture></a>
-
-<br>
 
 ### [Geospatial Intelligence & Software Architecture](https://github.com/ChrisMahlke/ChrisMahlke/blob/master/projects/geospatial.md)
 
@@ -61,8 +55,6 @@ Spatial analytics, demographic analysis, cloud architecture and data-driven appl
 <a href="https://github.com/ChrisMahlke/doppelganger"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-dark.png"><img src="images/doppelganger-light.png" width="48" height="48" alt="Demographic Doppelgänger" title="Demographic Doppelgänger"></picture></a>
 <a href="https://github.com/ChrisMahlke/doppelganger-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="images/doppelganger-engine-dark.png"><img src="images/doppelganger-engine-light.png" width="48" height="48" alt="Doppelgänger Engine" title="Doppelgänger Engine"></picture></a>
 <a href="https://github.com/ChrisMahlke/api-gateway-spec"><picture><source media="(prefers-color-scheme: dark)" srcset="images/api-gateway-spec-dark.png"><img src="images/api-gateway-spec-light.png" width="48" height="48" alt="API Gateway spec" title="API Gateway spec"></picture></a>
-
-<br>
 
 ## Writing
 
