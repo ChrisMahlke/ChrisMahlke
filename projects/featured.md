@@ -2,6 +2,8 @@
 
 # Featured
 
+Grounded AI, cartography, on-device models and well-tested native apps.
+
 <table>
 <tr>
 <td width="90" valign="top"><a href="https://chrismahlke.github.io/chorographer/"><picture><source media="(prefers-color-scheme: dark)" srcset="../images/chorographer-dark.png"><img src="../images/chorographer-light.png" width="64" height="64" alt="Chorographer"></picture></a></td>
