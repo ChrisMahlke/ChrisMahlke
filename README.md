@@ -11,7 +11,7 @@ Application Developer working on how people use AI systems and on the interfaces
 
 ---
 
-## Projects
+## Independent Projects
 
 ### [Featured](https://github.com/ChrisMahlke/ChrisMahlke/blob/master/projects/featured.md)
 
